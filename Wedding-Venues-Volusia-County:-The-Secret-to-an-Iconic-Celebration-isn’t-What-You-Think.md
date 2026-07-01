@@ -1,4 +1,4 @@
-Volusia County is quickly becoming a top choice for couples seeking extraordinary wedding venues. From sandy beaches to elegant estates, the region offers unique settings, affordability, and unforgettable experiences for every style.
+_**Volusia County is quickly becoming a top choice for couples seeking extraordinary wedding venues. From sandy beaches to elegant estates, the region offers unique settings, affordability, and unforgettable experiences for every style.**_
 
 ![alt](https://public-files.gumroad.com/k3f8jiqpozs3ob9gszyp19xh4nod)
 
@@ -28,7 +28,7 @@ If you dream of exchanging vows under a big blue sky or beside the rhythmic wave
 
 Imagine saying “I do” with the Atlantic surf as your soundtrack. Beach venues in New Smyrna and Ormond Beach offer incredible sunrise or sunset ceremonies. Permits are easy to obtain, and the scenery is truly unbeatable for wedding photos.
 
-**Rustic Barns and Farms **
+**Rustic Barns and Farms**
 
 Prefer a country-chic celebration? Volusia’s historic barns and sprawling farms create a charming, intimate setting. Think string lights, hay bale seating, and wildflower bouquets. Perfect for couples who want a touch of Southern romance.
 
@@ -68,7 +68,7 @@ Florida couples often mention how venues here “don’t feel like the same-old 
 
 • Ask about inclusions: tables, chairs, lighting, and day-of coordinators.
 
-[Contact](mailto:events.info@miabellagardens.com) our team for availability, personalized recommendations, and expert guidance.
+_**[Contact](mailto:events.info@miabellagardens.com)**_ our team for availability, personalized recommendations, and expert guidance.
 
 **Local Trends and Industry Insights**
 
