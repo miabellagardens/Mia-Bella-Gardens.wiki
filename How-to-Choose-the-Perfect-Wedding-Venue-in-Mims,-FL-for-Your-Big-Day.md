@@ -38,6 +38,6 @@ The perfect venue should do more than provide a place to celebrate. It should cr
 
 If you're ready to begin planning your dream celebration, start exploring your venue options today. Contact your location to schedule a tour, discuss available dates and learn more about wedding packages.
 
-_**[Call Now](tel:3219892498)**_ to schedule your tour and begin creating your memorable wedding celebration.
+Call Now to schedule your tour and begin creating your memorable wedding celebration.
 
 Selecting the wedding venue in Mims, FL can make your wedding planning experience smoother and your celebration more memorable. By considering guest capacity, style, accessibility, services and budget, you can confidently choose a location that suits your vision and creates memories.
