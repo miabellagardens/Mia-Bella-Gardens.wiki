@@ -1,6 +1,8 @@
 Choosing the location venue for your wedding is one of the most significant decisions for any couple. Wherever your big day goes – from the shore to the ballroom – you affect your guest experience, wedding pictures, decor, food, and more. You name it, and we will find a [Wedding Venue in Brevard County](https://www.miabellagardens.com/) for you!
 
+
 <img width="295" height="385" alt="image" src="https://github.com/user-attachments/assets/f5ac0f9d-1c67-4cd8-a808-8d04ad786e84" />
+
 
 **Plan Your Ideal Celebration**
 
